@@ -25,4 +25,8 @@ public class PersonService {
         return this.personDao.findByLastName(lastName).orElse(null);
     }
 
+    public List<PersonDto> findByDepartmentId(int id) {
+        return this.personDao.findByDepartmentId(id);
+    }
+
 }

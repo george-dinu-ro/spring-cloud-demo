@@ -29,4 +29,9 @@ public class PersonController {
         return this.personService.findByLastName(lastName);
     }
 
+    @GetMapping("/department/{id}")
+    List<PersonDto> findByDepartmentId(@PathVariable int id) {
+        return this.personService.findByDepartmentId(id);
+    }
+
 }

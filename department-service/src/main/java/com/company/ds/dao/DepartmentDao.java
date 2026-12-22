@@ -1,6 +1,6 @@
 package com.company.ds.dao;
 
-import com.company.ds.dto.DepartmentDto;
+import com.company.ds.dto.CompactDepartmentDto;
 import jakarta.annotation.PostConstruct;
 import org.springframework.stereotype.Repository;
 
@@ -11,34 +11,34 @@ import java.util.Optional;
 @Repository
 public class DepartmentDao {
 
-    private final List<DepartmentDto> departments = new ArrayList<>();
+    private final List<CompactDepartmentDto> departments = new ArrayList<>();
 
     @PostConstruct
     void init() {
         this.departments.addAll(List.of(
-                DepartmentDto.builder()
+                CompactDepartmentDto.builder()
                         .id(1)
                         .name("HR")
                         .build(),
-                DepartmentDto.builder()
+                CompactDepartmentDto.builder()
                         .id(2)
                         .name("IT")
                         .build(),
-                DepartmentDto.builder()
-                        .id(2)
+                CompactDepartmentDto.builder()
+                        .id(3)
                         .name("MANAGEMENT")
                         .build()));
     }
 
-    public List<DepartmentDto> findAll() {
+    public List<CompactDepartmentDto> findAll() {
         return this.departments;
     }
 
-    public Optional<DepartmentDto> findById(int id) {
+    public Optional<CompactDepartmentDto> findById(int id) {
         return this.departments.stream().filter(c -> c.id() == id).findFirst();
     }
 
-    public Optional<DepartmentDto> findByName(String name) {
+    public Optional<CompactDepartmentDto> findByName(String name) {
         return this.departments.stream().filter(c -> c.name().equals(name)).findFirst();
     }
 

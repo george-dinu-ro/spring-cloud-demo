@@ -55,4 +55,8 @@ public class PersonDao {
         return this.people.stream().filter(p -> p.lastName().equals(firstName)).findFirst();
     }
 
+    public List<PersonDto> findByDepartmentId(int id) {
+        return this.people.stream().filter(p -> p.departmentId() == id).toList();
+    }
+
 }
