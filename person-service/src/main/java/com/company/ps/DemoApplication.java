@@ -1,4 +1,4 @@
-package my.company.ps;
+package com.company.ps;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

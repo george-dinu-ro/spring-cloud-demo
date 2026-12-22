@@ -1,4 +1,4 @@
-package my.company.ps.dto;
+package com.company.ps.dto;
 
 import lombok.Builder;
 

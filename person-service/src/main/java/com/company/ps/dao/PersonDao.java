@@ -1,7 +1,7 @@
-package my.company.ps.dao;
+package com.company.ps.dao;
 
 import jakarta.annotation.PostConstruct;
-import my.company.ps.dto.PersonDto;
+import com.company.ps.dto.PersonDto;
 import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;

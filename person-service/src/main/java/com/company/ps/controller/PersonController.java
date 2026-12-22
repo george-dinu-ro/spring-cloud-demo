@@ -1,8 +1,8 @@
-package my.company.ps.controller;
+package com.company.ps.controller;
 
 import lombok.RequiredArgsConstructor;
-import my.company.ps.dto.PersonDto;
-import my.company.ps.service.PersonService;
+import com.company.ps.dto.PersonDto;
+import com.company.ps.service.PersonService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -21,12 +21,12 @@ public class PersonController {
 
     @GetMapping("/{id}")
     PersonDto findById(@PathVariable int id) {
-        return this.personService.findById(id).orElse(PersonDto.builder().build());
+        return this.personService.findById(id);
     }
 
     @GetMapping(params = "lastName")
     PersonDto findByLastName(@RequestParam String lastName) {
-        return this.personService.findByLastName(lastName).orElse(PersonDto.builder().build());
+        return this.personService.findByLastName(lastName);
     }
 
 }
