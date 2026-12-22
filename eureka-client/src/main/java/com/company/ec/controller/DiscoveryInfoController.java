@@ -1,7 +1,7 @@
 package com.company.ec.controller;
 
+import com.company.ec.service.DiscoveryInfoService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.cloud.client.discovery.DiscoveryClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -11,13 +11,13 @@ import java.util.List;
 @RequestMapping("/service-discovery")
 @RestController
 @RequiredArgsConstructor
-public class ServiceDiscoveryController {
+public class DiscoveryInfoController {
 
-    private final DiscoveryClient discoveryClient;
+    private final DiscoveryInfoService discoveryInfoService;
 
     @GetMapping
-    List<String> getRunningServices() {
-        return discoveryClient.getServices();
+    List<String> getServices() {
+        return discoveryInfoService.getServices();
     }
 
 }
